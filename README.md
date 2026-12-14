@@ -1,4 +1,4 @@
-Project ORB — Prototype UPDATE 0.7.2
+Project ORB — Prototype UPDATE 0.7.3
 
 Fix:
 - Adds a stronger final-output filter for unsolicited statements like
@@ -6,7 +6,13 @@ Fix:
   and similar wording.
 - The filter removes only the unnecessary meta-commentary sentence and
   preserves the actual answer.
-- Keeps the 0.7.1 settings, themes (Siri, Copilot, Liquid Glass, Custom), conversation window, and window-lifetime fixes.
+- Custom theme now has two independent color pickers:
+  1. Custom orb/base color.
+  2. Custom stripe color.
+- Both pickers and their color previews appear only when Custom theme is selected.
+- Both colors are saved in data/settings.json and restored on next launch.
+- The stripe color is used by the flowing internal orb ribbons.
+- Existing 0.7.2 response cleanup, themes, settings, and conversation behavior remain.
 
 Install:
     py -m pip install -r requirements.txt
