@@ -1,4 +1,16 @@
-Project ORB — Prototype 0.6.2
+Project ORB — Prototype 0.7.2
+
+Fix:
+- Adds a stronger final-output filter for unsolicited statements like
+  "no web verification was needed", "this doesn't require a web search",
+  and similar wording.
+- The filter removes only the unnecessary meta-commentary sentence and
+  preserves the actual answer.
+- Keeps the 0.7.1 settings, themes (Siri, Copilot, Liquid Glass, Custom), conversation window, and window-lifetime fixes.
+
+Install:
+    py -m pip install -r requirements.txt
+    py main.py
 
 **Included:**
 
@@ -20,9 +32,9 @@ Project ORB — Prototype 0.6.2
 
   -API requests run in a background thread
 
-**Not included yet:**
+  -Animations and different orbs depending on the state
 
--Animations and different orbs depending on the state
+**Not included yet:**
 
 -Voice input or spoken output
 
